@@ -1,0 +1,7 @@
+{
+  "name": "BacchFit - Elite Performance",
+  "description": "A high-performance fitness and nutrition tracking platform with AI-powered insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
